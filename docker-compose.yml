@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./output:/app/output
+      - ./app:/app/app
+    environment:
+      - OUTPUT_DIR=/app/output
